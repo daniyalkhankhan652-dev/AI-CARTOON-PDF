@@ -1,19 +1,12 @@
 
-
-
-
-
-
-
-
-
-streamlit>=1.36.0
-groq>=0.11.0
-pdfplumber>=0.11.0
-Pillow>=10.0.0
-gTTS>=2.5.0
+streamlit
+groq
+pdfplumber
+Pillow
+gTTS
 moviepy==1.0.3
-imageio-ffmpeg>=0.5.1
+imageio-ffmpeg
+
 
 
 
